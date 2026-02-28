@@ -1,3 +1,5 @@
+Due to the heavy burden of maintaining two versions of the API, this repository has been archived. Please use [the range version](https://github.com/yexuanxiao/ascii-afo).
+
 # ascii-tool
 
 A plain header-only ASCII classification/transform library, but with a modern C++23 iterator/range API.
